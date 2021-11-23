@@ -18,5 +18,7 @@ Using GMM, It is a distribution-based model. Here, we use gaussian distribution 
 * Bishop, C. (2006). Pattern Recognition and Machine Learning. Springer.
 * https://ai.stanford.edu/~syyeung/cvweb/tutorial3.html
 * https://opencv24-python-tutorials.readthedocs.io
+* https://towardsdatascience.com/machine-learning-algorithms-part-9-k-means-example-in-python-f2ad05ed5203
+
 
 
