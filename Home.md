@@ -1,3 +1,3 @@
-Welcome to the Image Segmentation wiki!
+Welcome to the page of Image Segmentation wiki!
 
 
